@@ -223,8 +223,8 @@ export const work: readonly WorkExperience[] = [
     startDate: "2020-10-01",
     endDate: "2022-03-31",
     summary: {
-      es: "Docente Titular en la carrera técnica de Ensamblaje y Mantenimiento. Asignaturas: Hardware, Redes, Sistemas Operativos. Puente directo con la habilidad de Hardware Hacking (OpenWrt, firmware). Ref: Ing. Ana Gabriela Montalván Salcedo, MBA (Coord. Talento Humano, CI 1103882955).",
-      en: "Associate Professor in the Computer Assembly & Maintenance technical career. Courses: Hardware, Networking, Operating Systems. Direct bridge to the Hardware Hacking skill (OpenWrt, firmware). Ref: Ana Gabriela Montalván Salcedo, MBA Eng. (HR Coordinator, ID 1103882955).",
+      es: "Docente Titular en la carrera técnica de Ensamblaje y Mantenimiento. Asignaturas: Hardware, Redes, Sistemas Operativos. Puente directo con la habilidad de Hardware Hacking (OpenWrt, firmware). Ref: Ing. Ana Gabriela Montalván Salcedo, MBA (Coord. Talento Humano).",
+      en: "Associate Professor in the Computer Assembly & Maintenance technical career. Courses: Hardware, Networking, Operating Systems. Direct bridge to the Hardware Hacking skill (OpenWrt, firmware). Ref: Ana Gabriela Montalván Salcedo, MBA Eng. (HR Coordinator).",
     },
     highlights: {
       es: [
